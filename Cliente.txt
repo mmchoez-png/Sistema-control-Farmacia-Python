@@ -1,0 +1,38 @@
+Cédula: 0956332613, Nombre: Mayerly Maylee
+Apellido: Choez Dominguez
+Email: mayerlym@gmail.com, Fecha Nacimiento: 10/02/2002 
+Fecha Registro: 25/06/2025 11:27:44
+
+========================================
+Cédula: 0956332614, Nombre: Olga Maria, Apellido: Dominguez Moreira, Email: olgadominguez@gmail.com, Fecha Nacimiento: 29/11/1999, Fecha Registro: 25/06/2025 12:49:18
+
+========================================
+Cédula: 0956332614, Nombre: Mayerly, Apellido: Dominguez, Email: mayerlychoezm@gmail.com, Fecha Nacimiento: 10/02/2002 , Fecha Registro: 06/07/2025 00:31:07
+========================================
+
+========================================
+Cédula: 0912345678
+Nombre: Olga
+Apellido: Moreira 
+Email: olgamoreira@gmail.com 
+Fecha Nacimiento: 15/10/1957
+Fecha Registro: 06/07/2025 19:39:34
+========================================
+Cédula: 0901722686, Nombre: tomas, Apellido: Dominguez, Email: tomas@gmail.com, Fecha Nac: 02/11/2015, Registro: 12/07/2025 14:53:33
+
+========================================
+Cédula: 0956332615
+Nombre: maylee
+Apellido: moreira 
+Email: maylee@gmail.com 
+Fecha Nacimiento: 10/02/2002
+Fecha Registro: 12/07/2025 15:05:13
+========================================
+
+Cédula: 0956332616, 
+Nombre: Anna, 
+Apellido: Moreira, 
+Email: anna@gmail.com, 
+Fecha Nac: 10/02/2002, 
+Registro: 25/07/2025 18:28:48
+Cédula: 0956332613, Nombre: Mayerly, Apellido: choez, Email: choez@gmail.com, Fecha Nac: 10/02/2002, Registro: 25/07/2025 19:14:46

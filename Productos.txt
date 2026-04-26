@@ -1,0 +1,10 @@
+
+ID Producto: 14, 
+Nombre: Paracetamol, 
+Precio: 0.25, 
+Stock: 100
+
+ID Producto: 11, 
+Nombre: Ibuprofeno, 
+Precio: 1.25, 
+Stock: 200

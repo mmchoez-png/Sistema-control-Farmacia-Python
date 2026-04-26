@@ -1,0 +1,7 @@
+ID Venta: 175200028249936, Fecha Venta: 08/07/2025 13:44:42, Cédula Cliente: 0956332613, ID Producto: 14, Nombre Producto: Singripal sobres, Cantidad: 5, Precio Unitario: $0.25, Subtotal: $1.25, IVA (12%): $0.15, Total a Pagar: $1.40
+ID Venta: 1752351325431002, Fecha Venta: 12/07/2025 15:15:25, Cédula Cliente: 0956332613, ID Producto: 14, Cantidad: 5, Precio Unitario: $0.25, Subtotal: $1.25, IVA (12%): $0.15, Total a Pagar: $1.40
+ID Venta: 1752351838237057, Fecha Venta: 12/07/2025 15:23:58, Cédula Cliente: 0956332613, ID Producto: 14, Cantidad: 15, Precio Unitario: $0.50, Subtotal: $7.50, IVA (12%): $0.90, Total a Pagar: $8.40
+ID Venta: 1752352245620734, Fecha Venta: 12/07/2025 15:30:45, Cédula Cliente: 0956332613, ID Producto: 14, Cantidad: 15, Precio Unitario: $0.25, Subtotal: $3.75, IVA (12%): $0.45, Total a Pagar: $4.20
+ID Venta: 1752352365751357, Fecha Venta: 12/07/2025 15:32:45, Cédula Cliente: 0956332613, ID Producto: 14, Cantidad: 15, Precio Unitario: $0.25, Subtotal: $3.75, IVA (12%): $0.45, Total a Pagar: $4.20
+ID Venta: 1752352932471777, Fecha Venta: 12/07/2025 15:42:12, Cédula Cliente: 0956332613, ID Producto: 02, Cantidad: 5, Precio Unitario: $10.00, Subtotal: $50.00, IVA (12%): $6.00, Total a Pagar: $56.00
+ID Venta: 1753487484217618, Fecha Venta: 25/07/2025 18:51:24, Cédula Cliente: 0956332613, ID Producto: 01, Cantidad: 3, Precio Unitario: $0.25, Subtotal: $0.75, IVA (12%): $0.09, Total a Pagar: $0.84
